@@ -1,33 +1,61 @@
-[![MasterHead](https://media.licdn.com/dms/image/C4E16AQEwkmAF4PQCiQ/profile-displaybackgroundimage-shrink_200_800/0/1606678801560?e=2147483647&v=beta&t=MGBV6TJsQFAT9HFYsIPtvQTg6yUoz9x6oGgvFBjJlug)](https://naivedya-13.io)
-<h1 align="center">Hi 👋, I'm Naivedya</h1>
-<h3 align="center">A passionate Full Stack developer from India</h3>
-<img align="right" alt="Coding" width="400" src="https://miro.medium.com/v2/resize:fit:828/format:webp/1*IRGHmiGsa16stedQvIaZfw.gif">
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=naivedya-13&label=Profile%20views&color=0e75b6&style=flat" alt="naivedya-13" /> </p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Naivedya%20Tripathi&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Backend%20%2F%20Full-Stack%20Engineer&descAlignY=57&descSize=18" width="100%" alt="Naivedya Tripathi, Backend / Full-Stack Engineer" />
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=naivedya-13" alt="naivedya-13" /></a> </p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Node.js+%2B+TypeScript+%2B+React;Payment+gateway+integrations;APIs%2C+microservices+and+security;LLM+%2F+AI+gateway+work" alt="Node.js, TypeScript, React, payments, APIs, security and AI" />
 
-- 🌱 I’m currently learning **DSA**
+[![Portfolio](https://img.shields.io/badge/Portfolio-naivedya.dev-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.naivedya.dev/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://linkedin.com/in/naivedyatripathi)
+[![LeetCode](https://img.shields.io/badge/LeetCode-_naivedya13-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/_naivedya13/)
+[![Email](https://img.shields.io/badge/Email-Say%20hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tripathi1303@gmail.com)
 
-- 👨‍💻 All of my projects are available at [https://naivedya-13.github.io/portfolio/](https://naivedya-13.github.io/portfolio/)
+</div>
 
-- 💬 Ask me about **Java, Python, MERN, SQL,etc.**
+## 👨‍💻 About me
 
-- 📫 How to reach me **tripathi1303@gmail.com**
+- 💼 **Software Development Engineer** at Enpointe Global, Mumbai
+- 🎟️ Building ticketing platforms for cinemas and performing arts, on web and React Native
+- 🎓 MSc IT at Mumbai University (expected 2027), BSc IT with 9.32 CGPA
+- 📍 Thane, India
 
-- ⚡ Fun fact **I think I am funny**
+## 🚀 What I do
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/naivedya-tripathi-29a960250" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="naivedya-tripathi-29a960250" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/_naivedya13" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="_naivedya13" height="30" width="40" /></a>
-</p>
+| Area | Highlights |
+|---|---|
+| 💳 **Payments** | Razorpay, Juspay, CCAvenue, Dibsy, Bank of Muscat in production |
+| ⚙️ **Backend** | REST APIs and microservices with Node.js, Express, Prisma and Knex |
+| 🔐 **Security** | OWASP practices, VAPT remediation, Helmet.js, CSP headers |
+| 🎬 **Integrations** | Cinema POS and ticketing APIs |
+| 🤖 **AI** | LLM gateway integrations (ChatGPT and Gemini APIs) |
+| ⚡ **Optimisation** | Cut database costs by about 75% with query tuning and Cloudflare caching |
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://babeljs.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/babeljs/babeljs-icon.svg" alt="babel" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
+## 🛠️ Tech stack
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=naivedya-13&show_icons=true&locale=en&layout=compact" alt="naivedya-13" /></p>
+<div align="center">
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=naivedya-13&show_icons=true&locale=en" alt="naivedya-13" /></p>
+<img src="https://skillicons.dev/icons?i=ts,js,nodejs,express,react,nextjs,tailwind&theme=dark" alt="TypeScript, JavaScript, Node.js, Express, React, Next.js, Tailwind" />
+<br/>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,prisma,docker,aws,cloudflare,git,postman,linux&theme=dark" alt="MySQL, PostgreSQL, MongoDB, Prisma, Docker, AWS, Cloudflare, Git, Postman, Linux" />
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=naivedya-13&" alt="naivedya-13" /></p>
+</div>
+
+## 🧩 Problem solving
+
+![GFG](https://img.shields.io/badge/GeeksforGeeks-200%2B%20solved-2F8D46?style=flat-square&logo=geeksforgeeks&logoColor=white)
+![LeetCode](https://img.shields.io/badge/LeetCode-100%2B%20solved-FFA116?style=flat-square&logo=leetcode&logoColor=black)
+![Naukri](https://img.shields.io/badge/Naukri%20coding%20contest-Top%200.38%25-4A90E2?style=flat-square)
+
+## 📊 GitHub activity
+
+<div align="center">
+
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=naivedya-13&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=naivedya-13&layout=compact&theme=tokyonight&hide_border=true&hide=html,css" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com/?user=naivedya-13&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+<img src="https://komarev.com/ghpvc/?username=naivedya-13&label=Profile%20views&color=2c5364&style=flat" alt="Profile views" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" alt="" />
+
+</div>
